@@ -1,0 +1,14 @@
+{
+"type": "FeatureCollection",
+"name": "damietta_districts",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{"type":"Feature","properties":{"district_id":"DMT-01","district_name":"Damietta City","district_ar":"دمياط","population":495000,"hosp_count":7,"avg_dist_km":2.81,"pct_2km":9.9,"pct_5km":55.2},"geometry":{"type":"Polygon","coordinates":[[[31.76,31.48],[31.89,31.48],[31.92,31.4],[31.87,31.35],[31.77,31.36],[31.76,31.48]]]}},
+{"type":"Feature","properties":{"district_id":"DMT-02","district_name":"Ras El-Bar","district_ar":"رأس البر","population":58000,"hosp_count":2,"avg_dist_km":0.79,"pct_2km":29.1,"pct_5km":98.2},"geometry":{"type":"Polygon","coordinates":[[[31.8,31.54],[31.87,31.54],[31.89,31.48],[31.79,31.48],[31.8,31.54]]]}},
+{"type":"Feature","properties":{"district_id":"DMT-03","district_name":"New Damietta","district_ar":"دمياط الجديدة","population":185000,"hosp_count":2,"avg_dist_km":4.1,"pct_2km":20.5,"pct_5km":78.9},"geometry":{"type":"Polygon","coordinates":[[[31.61,31.47],[31.73,31.47],[31.74,31.4],[31.62,31.4],[31.61,31.47]]]}},
+{"type":"Feature","properties":{"district_id":"DMT-04","district_name":"Kafr El-Battikh","district_ar":"كفر البطيخ","population":145000,"hosp_count":1,"avg_dist_km":0.2,"pct_2km":16.8,"pct_5km":58.7},"geometry":{"type":"Polygon","coordinates":[[[31.73,31.47],[31.76,31.48],[31.77,31.36],[31.78,31.31],[31.73,31.31],[31.72,31.4],[31.73,31.47]]]}},
+{"type":"Feature","properties":{"district_id":"DMT-05","district_name":"Kafr Saad","district_ar":"كفر سعد","population":365000,"hosp_count":1,"avg_dist_km":8.25,"pct_2km":6.8,"pct_5km":28.9},"geometry":{"type":"Polygon","coordinates":[[[31.52,31.43],[31.62,31.4],[31.74,31.4],[31.72,31.34],[31.65,31.27],[31.53,31.28],[31.52,31.43]]]}},
+{"type":"Feature","properties":{"district_id":"DMT-06","district_name":"Faraskour","district_ar":"فارسكور","population":285000,"hosp_count":1,"avg_dist_km":5.87,"pct_2km":3.1,"pct_5km":27.4},"geometry":{"type":"Polygon","coordinates":[[[31.65,31.27],[31.72,31.34],[31.73,31.31],[31.78,31.31],[31.77,31.36],[31.87,31.35],[31.83,31.22],[31.68,31.23],[31.65,31.27]]]}},
+{"type":"Feature","properties":{"district_id":"DMT-07","district_name":"Zarqa","district_ar":"الزرقا","population":175000,"hosp_count":1,"avg_dist_km":7.26,"pct_2km":4.8,"pct_5km":29.7},"geometry":{"type":"Polygon","coordinates":[[[31.55,31.28],[31.65,31.27],[31.68,31.23],[31.83,31.22],[31.78,31.14],[31.57,31.15],[31.55,31.28]]]}}
+]
+}

@@ -1,0 +1,22 @@
+{
+"type": "FeatureCollection",
+"name": "hospitals",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{"type":"Feature","properties":{"hosp_id":"H01","name":"Damietta General Hospital","name_ar":"مستشفى دمياط العام","type":"General","source":"Damietta Health Directorate / Verified List","district_name":"Damietta City"},"geometry":{"type":"Point","coordinates":[31.8132,31.4175]}},
+{"type":"Feature","properties":{"hosp_id":"H02","name":"El-Helal Health Insurance Hospital","name_ar":"مستشفى الهلال للتأمين الصحي","type":"Insurance","source":"Damietta Health Directorate / Verified List","district_name":"Damietta City"},"geometry":{"type":"Point","coordinates":[31.8155,31.4148]}},
+{"type":"Feature","properties":{"hosp_id":"H03","name":"Damietta Fever Hospital","name_ar":"مستشفى الحميات","type":"Specialized","source":"Damietta Health Directorate / Verified List","district_name":"Damietta City"},"geometry":{"type":"Point","coordinates":[31.8215,31.4192]}},
+{"type":"Feature","properties":{"hosp_id":"H04","name":"Damietta Chest Hospital","name_ar":"مستشفى الصدر","type":"Specialized","source":"Damietta Health Directorate / Verified List","district_name":"Damietta City"},"geometry":{"type":"Point","coordinates":[31.819,31.4165]}},
+{"type":"Feature","properties":{"hosp_id":"H05","name":"Damietta Endemic Diseases Hospital","name_ar":"مستشفى المتوطنة","type":"Specialized","source":"Damietta Health Directorate / Verified List","district_name":"Damietta City"},"geometry":{"type":"Point","coordinates":[31.8202,31.4178]}},
+{"type":"Feature","properties":{"hosp_id":"H06","name":"Damietta Dermatology Hospital","name_ar":"مستشفى الأمراض الجلدية","type":"Specialized","source":"Damietta Health Directorate / Verified List","district_name":"Damietta City"},"geometry":{"type":"Point","coordinates":[31.8178,31.4185]}},
+{"type":"Feature","properties":{"hosp_id":"H07","name":"Damietta Ophthalmology Hospital","name_ar":"مستشفى الرمد","type":"Specialized","source":"Damietta Health Directorate / Verified List","district_name":"Damietta City"},"geometry":{"type":"Point","coordinates":[31.8112,31.413]}},
+{"type":"Feature","properties":{"hosp_id":"H13","name":"Ras El-Bar Central Hospital","name_ar":"مستشفى رأس البر المركزي","type":"Central","source":"Damietta Health Directorate / Verified List","district_name":"Ras El-Bar"},"geometry":{"type":"Point","coordinates":[31.8395,31.5095]}},
+{"type":"Feature","properties":{"hosp_id":"H14","name":"Ras El-Bar Day Surgery Hospital","name_ar":"مستشفى جراحات اليوم الواحد برأس البر","type":"Specialized","source":"Damietta Health Directorate / Verified List","district_name":"Ras El-Bar"},"geometry":{"type":"Point","coordinates":[31.8445,31.515]}},
+{"type":"Feature","properties":{"hosp_id":"H11","name":"Al-Azhar University Hospital (New Damietta)","name_ar":"مستشفى جامعة الأزهر بدمياط الجديدة","type":"University","source":"Damietta Health Directorate / Verified List","district_name":"New Damietta"},"geometry":{"type":"Point","coordinates":[31.6861,31.4283]}},
+{"type":"Feature","properties":{"hosp_id":"H12","name":"Damietta Military Hospital (New Damietta)","name_ar":"المستشفى العسكري بدمياط الجديدة","type":"Military/General","source":"Damietta Health Directorate / Verified List","district_name":"New Damietta"},"geometry":{"type":"Point","coordinates":[31.6914,31.4403]}},
+{"type":"Feature","properties":{"hosp_id":"H09","name":"Kafr El-Battikh Central Hospital","name_ar":"مستشفى كفر البطيخ المركزي","type":"Central","source":"Damietta Health Directorate / Verified List","district_name":"Kafr El-Battikh"},"geometry":{"type":"Point","coordinates":[31.7605,31.3235]}},
+{"type":"Feature","properties":{"hosp_id":"H10","name":"Kafr Saad Central Hospital","name_ar":"مستشفى كفر سعد المركزي","type":"Central","source":"Damietta Health Directorate / Verified List","district_name":"Kafr Saad"},"geometry":{"type":"Point","coordinates":[31.6855,31.3585]}},
+{"type":"Feature","properties":{"hosp_id":"H08","name":"Faraskour Central Hospital","name_ar":"مستشفى فارسكور المركزي","type":"Central","source":"Damietta Health Directorate / Verified List","district_name":"Faraskour"},"geometry":{"type":"Point","coordinates":[31.7147,31.3297]}},
+{"type":"Feature","properties":{"hosp_id":"H15","name":"Zarqa Central Hospital","name_ar":"مستشفى الزرقا المركزي","type":"Central","source":"Damietta Health Directorate / Verified List","district_name":"Zarqa"},"geometry":{"type":"Point","coordinates":[31.635,31.208]}}
+]
+}
