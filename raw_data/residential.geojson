@@ -1,0 +1,817 @@
+{
+  "type": "FeatureCollection",
+  "name": "residential",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "res_id": "R01",
+        "zone_name": "Damietta Downtown",
+        "est_pop": 68000
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.798,
+              31.405
+            ],
+            [
+              31.828,
+              31.405
+            ],
+            [
+              31.828,
+              31.429
+            ],
+            [
+              31.798,
+              31.429
+            ],
+            [
+              31.798,
+              31.405
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "res_id": "R02",
+        "zone_name": "El-Aasar & El-Senania",
+        "est_pop": 54000
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.781,
+              31.4008
+            ],
+            [
+              31.809,
+              31.4008
+            ],
+            [
+              31.809,
+              31.4232
+            ],
+            [
+              31.781,
+              31.4232
+            ],
+            [
+              31.781,
+              31.4008
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "res_id": "R03",
+        "zone_name": "Shatt Gheit El-Nasara",
+        "est_pop": 42000
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.841,
+              31.3938
+            ],
+            [
+              31.869,
+              31.3938
+            ],
+            [
+              31.869,
+              31.4162
+            ],
+            [
+              31.841,
+              31.4162
+            ],
+            [
+              31.841,
+              31.3938
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "res_id": "R04",
+        "zone_name": "Ezbet El-Borg South",
+        "est_pop": 39000
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.857,
+              31.4446
+            ],
+            [
+              31.883,
+              31.4446
+            ],
+            [
+              31.883,
+              31.4654
+            ],
+            [
+              31.857,
+              31.4654
+            ],
+            [
+              31.857,
+              31.4446
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "res_id": "R05",
+        "zone_name": "Ras El-Bar West",
+        "est_pop": 28000
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.822,
+              31.497
+            ],
+            [
+              31.842,
+              31.497
+            ],
+            [
+              31.842,
+              31.513
+            ],
+            [
+              31.822,
+              31.513
+            ],
+            [
+              31.822,
+              31.497
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "res_id": "R06",
+        "zone_name": "Ras El-Bar East",
+        "est_pop": 19000
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.842,
+              31.507
+            ],
+            [
+              31.862,
+              31.507
+            ],
+            [
+              31.862,
+              31.523
+            ],
+            [
+              31.842,
+              31.523
+            ],
+            [
+              31.842,
+              31.507
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "res_id": "R07",
+        "zone_name": "New Damietta Districts 1-4",
+        "est_pop": 64000
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.659,
+              31.4222
+            ],
+            [
+              31.691,
+              31.4222
+            ],
+            [
+              31.691,
+              31.4478
+            ],
+            [
+              31.659,
+              31.4478
+            ],
+            [
+              31.659,
+              31.4222
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "res_id": "R08",
+        "zone_name": "New Damietta District 5 West",
+        "est_pop": 28000
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.627,
+              31.4146
+            ],
+            [
+              31.653,
+              31.4146
+            ],
+            [
+              31.653,
+              31.4354
+            ],
+            [
+              31.627,
+              31.4354
+            ],
+            [
+              31.627,
+              31.4146
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "res_id": "R09",
+        "zone_name": "Kafr El-Battikh Town",
+        "est_pop": 46000
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.744,
+              31.3128
+            ],
+            [
+              31.772,
+              31.3128
+            ],
+            [
+              31.772,
+              31.3352
+            ],
+            [
+              31.744,
+              31.3352
+            ],
+            [
+              31.744,
+              31.3128
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "res_id": "R10",
+        "zone_name": "El-Riyad Rural",
+        "est_pop": 24000
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.732,
+              31.3846
+            ],
+            [
+              31.758,
+              31.3846
+            ],
+            [
+              31.758,
+              31.4054
+            ],
+            [
+              31.732,
+              31.4054
+            ],
+            [
+              31.732,
+              31.3846
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "res_id": "R11",
+        "zone_name": "Kafr Saad Town",
+        "est_pop": 48000
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.672,
+              31.3478
+            ],
+            [
+              31.7,
+              31.3478
+            ],
+            [
+              31.7,
+              31.3702
+            ],
+            [
+              31.672,
+              31.3702
+            ],
+            [
+              31.672,
+              31.3478
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "res_id": "R12",
+        "zone_name": "Kafr El-Ghawabyn",
+        "est_pop": 21000
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.561,
+              31.3738
+            ],
+            [
+              31.589,
+              31.3738
+            ],
+            [
+              31.589,
+              31.3962
+            ],
+            [
+              31.561,
+              31.3962
+            ],
+            [
+              31.561,
+              31.3738
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "res_id": "R13",
+        "zone_name": "El-Tawfiqiya Rural",
+        "est_pop": 26000
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.53,
+              31.298
+            ],
+            [
+              31.56,
+              31.298
+            ],
+            [
+              31.56,
+              31.322
+            ],
+            [
+              31.53,
+              31.322
+            ],
+            [
+              31.53,
+              31.298
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "res_id": "R14",
+        "zone_name": "Meet Abughaleb",
+        "est_pop": 31000
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.596,
+              31.3254
+            ],
+            [
+              31.62,
+              31.3254
+            ],
+            [
+              31.62,
+              31.3446
+            ],
+            [
+              31.596,
+              31.3446
+            ],
+            [
+              31.596,
+              31.3254
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "res_id": "R15",
+        "zone_name": "Faraskour Town",
+        "est_pop": 51000
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.701,
+              31.3188
+            ],
+            [
+              31.729,
+              31.3188
+            ],
+            [
+              31.729,
+              31.3412
+            ],
+            [
+              31.701,
+              31.3412
+            ],
+            [
+              31.701,
+              31.3188
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "res_id": "R16",
+        "zone_name": "El-Horani & Kafr El-Arab",
+        "est_pop": 27000
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.732,
+              31.2846
+            ],
+            [
+              31.758,
+              31.2846
+            ],
+            [
+              31.758,
+              31.3054
+            ],
+            [
+              31.732,
+              31.3054
+            ],
+            [
+              31.732,
+              31.2846
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "res_id": "R17",
+        "zone_name": "El-Roda",
+        "est_pop": 33000
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.779,
+              31.2576
+            ],
+            [
+              31.805,
+              31.2576
+            ],
+            [
+              31.805,
+              31.2784
+            ],
+            [
+              31.779,
+              31.2784
+            ],
+            [
+              31.779,
+              31.2576
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "res_id": "R18",
+        "zone_name": "Gheit El-Nasara South",
+        "est_pop": 22000
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.832,
+              31.2696
+            ],
+            [
+              31.858,
+              31.2696
+            ],
+            [
+              31.858,
+              31.2904
+            ],
+            [
+              31.832,
+              31.2904
+            ],
+            [
+              31.832,
+              31.2696
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "res_id": "R19",
+        "zone_name": "Zarqa Town",
+        "est_pop": 41000
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.621,
+              31.1968
+            ],
+            [
+              31.649,
+              31.1968
+            ],
+            [
+              31.649,
+              31.2192
+            ],
+            [
+              31.621,
+              31.2192
+            ],
+            [
+              31.621,
+              31.1968
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "res_id": "R20",
+        "zone_name": "El-Serw",
+        "est_pop": 29000
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.641,
+              31.2316
+            ],
+            [
+              31.667,
+              31.2316
+            ],
+            [
+              31.667,
+              31.2524
+            ],
+            [
+              31.641,
+              31.2524
+            ],
+            [
+              31.641,
+              31.2316
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "res_id": "R21",
+        "zone_name": "Daqahla & Sharamsah",
+        "est_pop": 24500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.73,
+              31.168
+            ],
+            [
+              31.76,
+              31.168
+            ],
+            [
+              31.76,
+              31.192
+            ],
+            [
+              31.73,
+              31.192
+            ],
+            [
+              31.73,
+              31.168
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "res_id": "R22",
+        "zone_name": "El-Bisharwa Rural",
+        "est_pop": 17500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.782,
+              31.1946
+            ],
+            [
+              31.808,
+              31.1946
+            ],
+            [
+              31.808,
+              31.2154
+            ],
+            [
+              31.782,
+              31.2154
+            ],
+            [
+              31.782,
+              31.1946
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "res_id": "R23",
+        "zone_name": "Um El-Rezk",
+        "est_pop": 16000
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.581,
+              31.1738
+            ],
+            [
+              31.609,
+              31.1738
+            ],
+            [
+              31.609,
+              31.1962
+            ],
+            [
+              31.581,
+              31.1962
+            ],
+            [
+              31.581,
+              31.1738
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -4,10 +4,11 @@ Spatial equity and healthcare accessibility analysis across **Damietta Governora
 
 ## Project Structure
 
+- `Analysis of Hospitals in Damietta.qgz` — Saved QGIS Desktop project file with styled layers and OpenStreetMap basemap.
 - `qgis_damietta_analysis.py` — PyQGIS script for QGIS Desktop (`EPSG:32636` reprojection, `native:clip`, `2 km` & `5 km` `native:buffer`, `qgis:distancetonearesthub`, `native:joinattributesbylocation`, underserved zone extraction, symbology, and `EPSG:4326` GeoJSON export).
+- `raw_data/` — Base input residential polygons (`residential.geojson`).
 - `data/` — Exported GeoJSON layers (`damietta_districts.geojson`, `hospitals.geojson`, `buffer_2km.geojson`, `buffer_5km.geojson`, `underserved_areas.geojson`).
 - `index.html`, `styles.css`, `app.js` — Interactive Web GIS Dashboard built with **Leaflet.js**, **Tailwind CSS**, and **Chart.js**.
-- `docs/` — Project documentation in Arabic (`Damietta_GIS_Study_Guide_AR.pdf`) and English (`Damietta_Hospital_Spatial_Equity_Report_EN.pdf`).
 
 ## Running Locally
 
